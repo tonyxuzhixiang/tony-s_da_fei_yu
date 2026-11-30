@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>【应用名称】 — 法律条款</title>
+<meta name="robots" content="all">
+<style>
+  :root{ --fg:#1a1a1a; --muted:#5f6b7a; --bg:#ffffff; --line:#e3e8ef;
+         --accent:#2f6fed; --soft:#f6f8fb; }
+  @media (prefers-color-scheme: dark){
+    :root{ --fg:#e8eaed; --muted:#9aa4b2; --bg:#14171c; --line:#2b313b;
+           --accent:#7aa7ff; --soft:#1b2027; }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--fg);
+       font:16px/1.8 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;}
+  .wrap{max-width:760px;margin:0 auto;padding:80px 24px}
+  h1{font-size:30px;margin:0 0 8px;line-height:1.4}
+  .sub{color:var(--muted);margin-bottom:44px}
+  .cards{display:grid;gap:16px;grid-template-columns:1fr 1fr}
+  @media (max-width:600px){ .cards{grid-template-columns:1fr} }
+  a.card{display:block;background:var(--soft);border:1px solid var(--line);border-radius:12px;
+         padding:24px;text-decoration:none;color:var(--fg);transition:border-color .15s, transform .15s}
+  a.card:hover{border-color:var(--accent);transform:translateY(-2px)}
+  a.card b{display:block;font-size:18px;margin-bottom:6px}
+  a.card span{color:var(--muted);font-size:14px;line-height:1.7}
+  footer{margin-top:56px;padding-top:24px;border-top:1px solid var(--line);
+         color:var(--muted);font-size:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>【应用名称】</h1>
+  <div class="sub">法律条款与数据说明 · 运营者：【运营者名称】</div>
+
+  <div class="cards">
+    <a class="card" href="./terms.html">
+      <b>服务条款 →</b>
+      <span>使用本服务的规则、用户行为规范、责任范围与争议解决方式。</span>
+    </a>
+    <a class="card" href="./privacy.html">
+      <b>隐私政策 →</b>
+      <span>我们收集哪些信息、如何使用与共享、保存期限以及你享有的权利。</span>
+    </a>
+  </div>
+
+  <footer>
+    <p>生效日期：【生效日期】 · 联系邮箱：<a href="mailto:【联系邮箱】" style="color:inherit">【联系邮箱】</a></p>
+    <p>© 【生效年份】 【运营者名称】 保留所有权利。</p>
+  </footer>
+</div>
+</body>
+</html>
